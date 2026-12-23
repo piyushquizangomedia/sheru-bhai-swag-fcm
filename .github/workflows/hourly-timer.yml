@@ -1,0 +1,53 @@
+name: Hourly timer
+
+# GitHub's cron starts hours late, so this workflow keeps its own time. The
+# "hourly-timer" environment has a wait timer (Settings > Environments, 30 min;
+# no runner is used while waiting). After the wait, a run queues the next timer
+# and starts send-fcm.yml, which sends at most once per IST hour.
+# To stop: disable this workflow in the Actions tab and cancel the waiting run.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */2 * * *'   # restarts the chain if it ever breaks
+
+permissions:
+  actions: write   # start workflows
+
+concurrency:
+  group: hourly-timer
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: hourly-timer
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Queue the next timer
+        run: |
+          # Without the wait timer this would loop non-stop, so refuse to continue.
+          created=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .created_at)
+          age=$(( $(date +%s) - $(date -d "$created" +%s) ))
+          echo "Waited ${age}s"
+          if [ "$age" -lt 90 ]; then
+            echo "::error::Environment 'hourly-timer' has no wait timer; stopping."
+            exit 1
+          fi
+          others=$(gh api "repos/$GH_REPO/actions/workflows/hourly-timer.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.status != \"completed\" and .id != $GITHUB_RUN_ID)] | length")
+          if [ "$others" -gt 0 ]; then echo "Next timer is already queued"; exit 0; fi
+          for i in 1 2 3 4 5; do
+            gh workflow run hourly-timer.yml --ref main && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Send this hour's notification
+        if: always()
+        run: |
+          hour=$(TZ=Asia/Kolkata date +%-H)
+          if [ "$hour" -lt 7 ]; then echo "Quiet hours (IST)"; exit 0; fi
+          gh workflow run send-fcm.yml --ref main -f dry_run=false

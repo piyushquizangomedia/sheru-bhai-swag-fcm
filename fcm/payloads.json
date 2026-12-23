@@ -1,0 +1,4131 @@
+[
+  {
+    "id": 1,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🥁 Tadban Tadban… Bhai Is Here!",
+          "body": "The beat drops, Sheru Bhai arrives. Make your grand entry now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t101_tadban_entry.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "1",
+          "theme": "Auction Original",
+          "keyword": "tadban tadban"
+        }
+      }
+    }
+  },
+  {
+    "id": 2,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Arban Kharban, Trillion Trillion Dollar! 💰",
+          "body": "Bhai's bank balance has no limit. Check your Bank App!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t102_arban_kharban.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "2",
+          "theme": "Auction Original",
+          "keyword": "arban kharban"
+        }
+      }
+    }
+  },
+  {
+    "id": 3,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Meri Boli… Ek Arab! 🔨",
+          "body": "Nobody outbids Sheru Bhai. Go flex your billionaire life!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t103_meri_boli.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t103_meri_boli.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t103_meri_boli.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "3",
+          "theme": "Auction Original",
+          "keyword": "meri boli ek arab"
+        }
+      }
+    }
+  },
+  {
+    "id": 4,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Ghop Ghop Dollar 💸",
+          "body": "Money too much to count? Throw it in the air, Bhai!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t104_ghop_ghop.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "4",
+          "theme": "Auction Original",
+          "keyword": "ghop ghop dollar"
+        }
+      }
+    }
+  },
+  {
+    "id": 5,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Tadban Tadban… Arban Kharban 🦁",
+          "body": "The viral auction king is waiting in the 3D open world!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t105_full_chant.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t105_full_chant.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t105_full_chant.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "5",
+          "theme": "Auction Original",
+          "keyword": "tadban tadban arban kharban"
+        }
+      }
+    }
+  },
+  {
+    "id": 6,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Kisi Ne Ek Arab Bola? Bhai Ne Kharab! 😎",
+          "body": "Upgrade from arab to kharab – live the richest life now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t106_outbid.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t106_outbid.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t106_outbid.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "6",
+          "theme": "Auction Original",
+          "keyword": "auction outbid"
+        }
+      }
+    }
+  },
+  {
+    "id": 7,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Auction Mein Supercar Jeeti! 🏎️",
+          "body": "Your new lion hypercar is in the garage. Take it out!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t107_auction_car.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t107_auction_car.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t107_auction_car.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "7",
+          "theme": "Auction Original",
+          "keyword": "auction supercar"
+        }
+      }
+    }
+  },
+  {
+    "id": 8,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Bid Lagi, Jet Aaya ✈️",
+          "body": "Meri boli ek arab – and the private jet is yours. Fly now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t108_auction_jet.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t108_auction_jet.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t108_auction_jet.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "8",
+          "theme": "Auction Original",
+          "keyword": "auction jet"
+        }
+      }
+    }
+  },
+  {
+    "id": 9,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Poora Island Hi Khareed Liya 🏝️",
+          "body": "Arban kharban later – first explore your island!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t109_island.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t109_island.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t109_island.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "9",
+          "theme": "Auction Original",
+          "keyword": "auction island"
+        }
+      }
+    }
+  },
+  {
+    "id": 10,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Aaj Ka Episode: Bhai Ki Zindagi 🎬",
+          "body": "Like the AI serial, but YOU control the story. Play now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t110_episode.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t110_episode.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t110_episode.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "10",
+          "theme": "Auction Original",
+          "keyword": "sheru bhai serial"
+        }
+      }
+    }
+  },
+  {
+    "id": 11,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Chota Sheru Bhi Bolta Hai: Tadban! 🐾",
+          "body": "Even the cub knows the chant. Do you? Play now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t111_chota_tadban.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "11",
+          "theme": "Auction Original",
+          "keyword": "chota sheru tadban"
+        }
+      }
+    }
+  },
+  {
+    "id": 12,
+    "schedule": {
+      "type": "rotation",
+      "slot": "07:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Tadban Tadban… Subah Ho Gayi! ☀️",
+          "body": "Rise and shine, Bhai. Your royal day starts with a drumroll!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n01_tadban_morning.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "12",
+          "theme": "Auction Original",
+          "keyword": "tadban tadban morning"
+        }
+      }
+    }
+  },
+  {
+    "id": 13,
+    "schedule": {
+      "type": "rotation",
+      "weekend_only": true
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Weekend Aaya, Tadban Tadban! 🎉",
+          "body": "Mansion party, supercars and jets – full weekend swag!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n02_tadban_weekend.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "13",
+          "theme": "Auction Original",
+          "keyword": "tadban tadban weekend"
+        }
+      }
+    }
+  },
+  {
+    "id": 14,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Hypercar Ki Boli? Ek Arab! 🏎️",
+          "body": "The lion hypercar is yours. Go take it for a spin!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n03_boli_hypercar.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "14",
+          "theme": "Auction Original",
+          "keyword": "meri boli ek arab hypercar"
+        }
+      }
+    }
+  },
+  {
+    "id": 15,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Diamond Crown? Meri Boli Ek Arab! 💎",
+          "body": "Win the auction, wear the crown. Open your wardrobe now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n04_boli_crown.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "15",
+          "theme": "Auction Original",
+          "keyword": "meri boli ek arab crown"
+        }
+      }
+    }
+  },
+  {
+    "id": 16,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Garage Mein Gaadiyan: Arban Kharban 🚗",
+          "body": "Okay, 15 – but every one is a beast. Which one today?",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n05_garage.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n05_garage.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n05_garage.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "16",
+          "theme": "Auction Original",
+          "keyword": "arban kharban garage"
+        }
+      }
+    }
+  },
+  {
+    "id": 17,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Treasure Room Update: Arban Kharban 🪙",
+          "body": "Gold count just went off the charts. Go see it!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n06_treasure.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n06_treasure.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n06_treasure.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "17",
+          "theme": "Auction Original",
+          "keyword": "arban kharban treasure"
+        }
+      }
+    }
+  },
+  {
+    "id": 18,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Trillion Trillion Dollar Ka Sher 🦁",
+          "body": "Richest lion on the island. Live like him today!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n07_trillion.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n07_trillion.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n07_trillion.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "18",
+          "theme": "Auction Original",
+          "keyword": "trillion trillion dollar"
+        }
+      }
+    }
+  },
+  {
+    "id": 19,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Ghop Ghop Dollar, Ghop Ghop Swag 💸",
+          "body": "Throw banknotes in the air from your mansion balcony!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n08_ghop_swag.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "19",
+          "theme": "Auction Original",
+          "keyword": "ghop ghop dollar money rain"
+        }
+      }
+    }
+  },
+  {
+    "id": 20,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Bank App Bol Raha: Ghop Ghop! 📱",
+          "body": "Your balance is too big to count. Check it now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n09_ghop_bank.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "20",
+          "theme": "Auction Original",
+          "keyword": "ghop ghop dollar bank"
+        }
+      }
+    }
+  },
+  {
+    "id": 21,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Tadban Tadban… Chopper Aa Gaya 🚁",
+          "body": "Your helicopter just landed at Royal Hill. Fly now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n10_tadban_heli.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "21",
+          "theme": "Auction Original",
+          "keyword": "tadban tadban helicopter"
+        }
+      }
+    }
+  },
+  {
+    "id": 22,
+    "schedule": {
+      "type": "lapsed_users"
+    },
+    "fcm": {
+      "message": {
+        "topic": "lapsed_users",
+        "notification": {
+          "title": "Bhai Ki Boli: Wapas Aa Jao! 🔨",
+          "body": "Royal Hill misses its king. One tap and you are back.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n11_boli_comeback.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "22",
+          "theme": "Auction Original",
+          "keyword": "meri boli comeback"
+        }
+      }
+    }
+  },
+  {
+    "id": 23,
+    "schedule": {
+      "type": "dated",
+      "date": "12-31",
+      "slot": "21:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Tadban Tadban… 2027 Aa Raha Hai! 🎆",
+          "body": "Ring in the New Year with a royal mansion party!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t_n12_tadban_ny.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "23",
+          "theme": "Auction Original",
+          "keyword": "tadban tadban new year"
+        }
+      }
+    }
+  },
+  {
+    "id": 24,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🚪 Gate Kholo! Sheru Bhai Ghar Aaye Hain",
+          "body": "Your Royal Hill gate opens only for you. Drive in like the boss!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t001_gate_kholo.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "24",
+          "theme": "Boss Entry",
+          "keyword": "gate kholo sheru bhai"
+        }
+      }
+    }
+  },
+  {
+    "id": 25,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Raasta Chhodo… Bhai Ki Entry Hai 🦁",
+          "body": "The whole island is waiting for your grand entry. Tap to arrive!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t002_entry.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t002_entry.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t002_entry.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "25",
+          "theme": "Boss Entry",
+          "keyword": "raasta chhodo entry"
+        }
+      }
+    }
+  },
+  {
+    "id": 26,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Shor Kyun Band Ho Gaya? 🤫",
+          "body": "Because Sheru Bhai just logged in. Show them who's back!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t003_silence.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t003_silence.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t003_silence.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "26",
+          "theme": "Boss Entry",
+          "keyword": "shor kyun band ho gaya"
+        }
+      }
+    }
+  },
+  {
+    "id": 27,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Jungle Ho Ya Sheher… Raja Ek Hi 👑",
+          "body": "The city needs its king. Come rule your island today!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t004_one_king.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t004_one_king.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t004_one_king.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "27",
+          "theme": "Boss Entry",
+          "keyword": "jungle ho ya sheher"
+        }
+      }
+    }
+  },
+  {
+    "id": 28,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Kursi Khali Karo, Asli Boss Aa Gaya 💼",
+          "body": "Your office chair is waiting at Royal Hill. Take your seat!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t005_kursi.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t005_kursi.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t005_kursi.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "28",
+          "theme": "Boss Entry",
+          "keyword": "kursi khali kariye"
+        }
+      }
+    }
+  },
+  {
+    "id": 29,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Apna Time Hum Khud Laate Hain ⏰",
+          "body": "Don't wait for your time – open Sheru Bhai and make it!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t006_apna_time.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t006_apna_time.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t006_apna_time.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "29",
+          "theme": "Boss Entry",
+          "keyword": "apna time"
+        }
+      }
+    }
+  },
+  {
+    "id": 30,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Hum Bolte Kam, Market Zyada Hilti Hai 📈",
+          "body": "Check your Bank App – Bhai's wealth just went up!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t007_market.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t007_market.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t007_market.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "30",
+          "theme": "Boss Entry",
+          "keyword": "hum bolte kam hain"
+        }
+      }
+    }
+  },
+  {
+    "id": 31,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Pehle Gaadi Dekho, Phir Baat Karo 🏎️",
+          "body": "15 luxury cars in your garage. Which one will do the talking today?",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t008_gaadi_dekho.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "31",
+          "theme": "Boss Entry",
+          "keyword": "pehle gaadi dekho"
+        }
+      }
+    }
+  },
+  {
+    "id": 32,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sheru Bhai Is Back! 🔥",
+          "body": "The island has been too quiet without you. Make some noise!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t009_back.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t009_back.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t009_back.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "32",
+          "theme": "Boss Entry",
+          "keyword": "sheru bhai aa gaya"
+        }
+      }
+    }
+  },
+  {
+    "id": 33,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Shaadi Kisi Ki Bhi, Entry Bhai Ki 💍",
+          "body": "Arrive at the party in a gold helicopter. Nobody beats that entry!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t010_wedding_entry.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "33",
+          "theme": "Boss Entry",
+          "keyword": "bhai ki entry wedding"
+        }
+      }
+    }
+  },
+  {
+    "id": 34,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Ek Arab? Theek Hai… Do Arab! 💰",
+          "body": "Bhai never loses a bid. Spend big in your billionaire life!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t011_ek_arab.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t011_ek_arab.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t011_ek_arab.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "34",
+          "theme": "Billionaire Flex",
+          "keyword": "ek arab do arab auction"
+        }
+      }
+    }
+  },
+  {
+    "id": 35,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🔨 Auction Mein Bhai Ka Raaj",
+          "body": "Everyone's bidding, but only one lion wins. Play the boss life!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t012_auction.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t012_auction.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t012_auction.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "35",
+          "theme": "Billionaire Flex",
+          "keyword": "sheru bhai auction"
+        }
+      }
+    }
+  },
+  {
+    "id": 36,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Das Hazaar Crore? Double Likho ✍️",
+          "body": "Your treasure room is overflowing. Go count your gold!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t013_double.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t013_double.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t013_double.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "36",
+          "theme": "Billionaire Flex",
+          "keyword": "das hazaar crore double"
+        }
+      }
+    }
+  },
+  {
+    "id": 37,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Cheque Mat Maango, Bank Khareed Lo 🏦",
+          "body": "Open your Bank App and flex that unlimited balance!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t014_bank.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t014_bank.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t014_bank.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "37",
+          "theme": "Billionaire Flex",
+          "keyword": "bank khareed lo"
+        }
+      }
+    }
+  },
+  {
+    "id": 38,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "💸 Paisa Hi Paisa!",
+          "body": "Throw banknotes in the air and show your desi swag!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t015_money_rain.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t015_money_rain.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t015_money_rain.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "38",
+          "theme": "Billionaire Flex",
+          "keyword": "money rain"
+        }
+      }
+    }
+  },
+  {
+    "id": 39,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Duniya Ka Sabse Ameer Sher 🦁",
+          "body": "Mansion, jets and 15 supercars. Live the richest lion life!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t016_richest.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t016_richest.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t016_richest.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "39",
+          "theme": "Billionaire Flex",
+          "keyword": "richest lion"
+        }
+      }
+    }
+  },
+  {
+    "id": 40,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sheru Bhai Ki Net Worth Kitni? 🤑",
+          "body": "Find out in your Bank App. Spoiler: it's a LOT.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t017_net_worth.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t017_net_worth.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t017_net_worth.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "40",
+          "theme": "Billionaire Flex",
+          "keyword": "sheru bhai net worth"
+        }
+      }
+    }
+  },
+  {
+    "id": 41,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Crown Bhi Diamond Ka 💎",
+          "body": "Swap your gold crown for diamonds – kings upgrade daily!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t018_diamond_crown.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "41",
+          "theme": "Billionaire Flex",
+          "keyword": "diamond crown flex"
+        }
+      }
+    }
+  },
+  {
+    "id": 42,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Khazana Khul Gaya! 🪙",
+          "body": "Your secret treasure room has new gold waiting. Go see!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t019_khazana.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t019_khazana.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t019_khazana.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "42",
+          "theme": "Billionaire Flex",
+          "keyword": "gold treasure"
+        }
+      }
+    }
+  },
+  {
+    "id": 43,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Supercar 40 Crore Ki 🏎️",
+          "body": "And Bhai still drives it like it's nothing. Take it out now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t020_40crore.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t020_40crore.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t020_40crore.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "43",
+          "theme": "Billionaire Flex",
+          "keyword": "40 crore supercar"
+        }
+      }
+    }
+  },
+  {
+    "id": 44,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Meeting 5 Min Ki, Chopper Chalu Rakho 🚁",
+          "body": "Your helicopter is on the helipad, rotors spinning. Fly now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t021_chopper.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t021_chopper.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t021_chopper.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "44",
+          "theme": "Sky Life",
+          "keyword": "chopper chalu rakho"
+        }
+      }
+    }
+  },
+  {
+    "id": 45,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Log Line Mein, Hum Badalon Ke Upar ☁️",
+          "body": "Skip the traffic. Take your jet above the island clouds!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t022_clouds.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t022_clouds.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t022_clouds.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "45",
+          "theme": "Sky Life",
+          "keyword": "badalon ke upar"
+        }
+      }
+    }
+  },
+  {
+    "id": 46,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Upar Baadal, Haath Mein Chai ☕",
+          "body": "Best chai is the one sipped from a helicopter. Fly today!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t023_chai_sky.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t023_chai_sky.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t023_chai_sky.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "46",
+          "theme": "Sky Life",
+          "keyword": "upar baadal haath mein chai"
+        }
+      }
+    }
+  },
+  {
+    "id": 47,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Traffic Jam Neeche Chhod Aaye 🛫",
+          "body": "Why drive when you can fly? Your fighter jet is ready.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t024_traffic.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t024_traffic.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t024_traffic.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "47",
+          "theme": "Sky Life",
+          "keyword": "traffic jam neeche"
+        }
+      }
+    }
+  },
+  {
+    "id": 48,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Upar Se Sab Chhota Dikhta Hai 👀",
+          "body": "Even your enemies. Take the jet up and see for yourself!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t025_upar_se.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t025_upar_se.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t025_upar_se.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "48",
+          "theme": "Sky Life",
+          "keyword": "upar se sab chhota"
+        }
+      }
+    }
+  },
+  {
+    "id": 49,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Bhai Ka Private Jet Ready ✈️",
+          "body": "Take off from the island airport in royal style!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t026_private_jet.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t026_private_jet.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t026_private_jet.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "49",
+          "theme": "Sky Life",
+          "keyword": "private jet sheru"
+        }
+      }
+    }
+  },
+  {
+    "id": 50,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Rooftop Landing Challenge 🚁",
+          "body": "Can you land perfectly at Royal Hill? Only real Bhais can!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t027_landing.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t027_landing.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t027_landing.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "50",
+          "theme": "Sky Life",
+          "keyword": "helicopter landing"
+        }
+      }
+    }
+  },
+  {
+    "id": 51,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Kitna Bhi Ameer Ho Jao… Tapri Chai ☕",
+          "body": "Even kings love cutting chai. Drive to the village for a break!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t028_tapri.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t028_tapri.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t028_tapri.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "51",
+          "theme": "Desi Street",
+          "keyword": "tapri ki chai"
+        }
+      }
+    }
+  },
+  {
+    "id": 52,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "40 Crore Ki Gaadi, 10 Rs Ki Chai 😄",
+          "body": "That's true desi swag. Live it now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t029_cutting_chai.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "52",
+          "theme": "Desi Street",
+          "keyword": "cutting chai 10 rupaye"
+        }
+      }
+    }
+  },
+  {
+    "id": 53,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Baarish Ruk Jaayegi. Sheru Bhai Nahi ☔",
+          "body": "It's raining on the island – perfect weather for a wild drive!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t030_baarish.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t030_baarish.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t030_baarish.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "53",
+          "theme": "Desi Street",
+          "keyword": "baarish ruk jayegi"
+        }
+      }
+    }
+  },
+  {
+    "id": 54,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Toofan Se Mat Darao… Hum Khud Toofan 🌪️",
+          "body": "Switch on storm weather and rule the roads!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t031_toofan.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t031_toofan.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t031_toofan.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "54",
+          "theme": "Desi Street",
+          "keyword": "hum khud toofan"
+        }
+      }
+    }
+  },
+  {
+    "id": 55,
+    "schedule": {
+      "type": "rotation",
+      "slot": "23:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Duniya So Rahi Hai… Hum Aage Hain 🌙",
+          "body": "Night drive time! Empty roads, top speed.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t032_night.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t032_night.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t032_night.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "55",
+          "theme": "Desi Street",
+          "keyword": "duniya so rahi hai"
+        }
+      }
+    }
+  },
+  {
+    "id": 56,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "DJ Wale, Bass Double Kar De! 🎶",
+          "body": "Pool party at Royal Hill tonight. Join the fun!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t033_dj.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t033_dj.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t033_dj.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "56",
+          "theme": "Desi Street",
+          "keyword": "dj bass double"
+        }
+      }
+    }
+  },
+  {
+    "id": 57,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Chintu, Camera Seedha Pakad! 📸",
+          "body": "Aaj Bhai ka vlog hai. Open the Camera App and shoot!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t034_vlog.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t034_vlog.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t034_vlog.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "57",
+          "theme": "Desi Street",
+          "keyword": "chintu camera vlog"
+        }
+      }
+    }
+  },
+  {
+    "id": 58,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Duniya Idhar, Sheru Bhai Udhar 🔥",
+          "body": "Be different. Be the boss. Play now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t035_duniya_idhar.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "58",
+          "theme": "Desi Street",
+          "keyword": "duniya idhar sheru bhai udhar"
+        }
+      }
+    }
+  },
+  {
+    "id": 59,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Bhai, Tension Mat Le 😎",
+          "body": "Take a royal break – your mansion and supercars are waiting.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t036_tension.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t036_tension.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t036_tension.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "59",
+          "theme": "Desi Street",
+          "keyword": "bhai tension mat le"
+        }
+      }
+    }
+  },
+  {
+    "id": 60,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Desi Swag, Royal Andaaz 👑",
+          "body": "Live like a king, drive like a boss, show your swag!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t037_swag.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t037_swag.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t037_swag.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "60",
+          "theme": "Desi Street",
+          "keyword": "desi swag"
+        }
+      }
+    }
+  },
+  {
+    "id": 61,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Chacha Ko Bolo, Gaon Ki Dawat Hai 🍛",
+          "body": "Drive to the countryside village – Bhai is visiting home!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t038_dawat.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t038_dawat.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t038_dawat.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "61",
+          "theme": "Village & Family",
+          "keyword": "gaon ki dawat"
+        }
+      }
+    }
+  },
+  {
+    "id": 62,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Wahi Laut Aaye… Bas Gaadi Badal Gayi 🚗",
+          "body": "Return to the village in your lion hypercar. Big flex!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t039_laut_aaye.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "62",
+          "theme": "Village & Family",
+          "keyword": "wahi laut aaye gaadi badal gayi"
+        }
+      }
+    }
+  },
+  {
+    "id": 63,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Gaadiyan Paanch, Sher Ek 🦁",
+          "body": "Lead your supercar convoy across the island highway!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t040_convoy.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t040_convoy.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t040_convoy.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "63",
+          "theme": "Village & Family",
+          "keyword": "gaadiyan paanch sher ek"
+        }
+      }
+    }
+  },
+  {
+    "id": 64,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Admission Nahi, Poora School Le Liya 🏫",
+          "body": "That's Bhai-level money. Check your Bank App now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t041_school.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t041_school.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t041_school.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "64",
+          "theme": "Village & Family",
+          "keyword": "poora school le liya"
+        }
+      }
+    }
+  },
+  {
+    "id": 65,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Cake Baad Mein, Pehle Chaabi Pakdo 🔑",
+          "body": "A new ride is waiting in your garage. Grab the keys!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t042_chaabi.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t042_chaabi.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t042_chaabi.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "65",
+          "theme": "Village & Family",
+          "keyword": "cake baad mein chaabi"
+        }
+      }
+    }
+  },
+  {
+    "id": 66,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Chota Sheru Bhi Fan Hai! 🦁",
+          "body": "Even the little one wants to be like Bhai. Show him how!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t043_chota.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t043_chota.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t043_chota.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "66",
+          "theme": "Chota Sheru",
+          "keyword": "chota sheru"
+        }
+      }
+    }
+  },
+  {
+    "id": 67,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Chota Sheru Asking: Aaj Kahan? 🐾",
+          "body": "Beach, village or stadium? Plan today's royal outing!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t044_chota_trip.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t044_chota_trip.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t044_chota_trip.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "67",
+          "theme": "Chota Sheru",
+          "keyword": "chota sheru viral"
+        }
+      }
+    }
+  },
+  {
+    "id": 68,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sheru Bhai Trend Ab Game Mein! 📱",
+          "body": "Stop watching reels – BE Sheru Bhai in the 3D open world!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t045_trend.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t045_trend.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t045_trend.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "68",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai trend"
+        }
+      }
+    }
+  },
+  {
+    "id": 69,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sheru Bhai Kaun Hai? 🤔",
+          "body": "Play and find out what it means to be the island's king!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t046_kaun_hai.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "69",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai kaun hai"
+        }
+      }
+    }
+  },
+  {
+    "id": 70,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Reels Mein Dekha, Ab Khud Khelo 🎮",
+          "body": "Drive his cars, fly his jets, wear his crown. Play now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t047_reels.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t047_reels.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t047_reels.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "70",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai reels"
+        }
+      }
+    }
+  },
+  {
+    "id": 71,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Asli Sheru Bhai Game Yahi Hai 🦁",
+          "body": "3D open world, 15 cars, jets and offline play. Jump in!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t049_real_game.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t049_real_game.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t049_real_game.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "71",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai game"
+        }
+      }
+    }
+  },
+  {
+    "id": 72,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Apna Sheru Bhai Video Banao 🎥",
+          "body": "Use the Camera App, capture epic moments, gain fame!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t050_video.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t050_video.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t050_video.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "72",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai video"
+        }
+      }
+    }
+  },
+  {
+    "id": 73,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sheru Bhai Ki Photo Chahiye? 📸",
+          "body": "Take royal selfies at Royal Hill and the beach!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t051_photo.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t051_photo.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t051_photo.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "73",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai photo"
+        }
+      }
+    }
+  },
+  {
+    "id": 74,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "4K Wallpaper Moment 🖼️",
+          "body": "Capture a stunning sunset shot with your Camera App!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t052_wallpaper.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t052_wallpaper.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t052_wallpaper.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "74",
+          "theme": "Viral Trend",
+          "keyword": "sheru bhai wallpaper 4k"
+        }
+      }
+    }
+  },
+  {
+    "id": 75,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Viral Lion, Now Playable 🦁",
+          "body": "The internet's favourite lion boss is waiting for you!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t054_viral_lion.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t054_viral_lion.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t054_viral_lion.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "75",
+          "theme": "Viral Trend",
+          "keyword": "ai lion trend"
+        }
+      }
+    }
+  },
+  {
+    "id": 76,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sher Akela Hi Kaafi Hai 🦁",
+          "body": "No squad needed. Rule the island solo – fully offline!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t057_akela.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t057_akela.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t057_akela.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "76",
+          "theme": "Attitude",
+          "keyword": "sher akela"
+        }
+      }
+    }
+  },
+  {
+    "id": 77,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Attitude Level: Sheru Bhai 😤",
+          "body": "Show the island your royal attitude today!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t058_attitude.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t058_attitude.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t058_attitude.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "77",
+          "theme": "Attitude",
+          "keyword": "attitude level lion"
+        }
+      }
+    }
+  },
+  {
+    "id": 78,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Boss Vibes Only 💼",
+          "body": "Black Premium suit + golden aviators = unstoppable.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t059_boss.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t059_boss.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t059_boss.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "78",
+          "theme": "Attitude",
+          "keyword": "boss vibes"
+        }
+      }
+    }
+  },
+  {
+    "id": 79,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Island Ka Raja Kaun? Tum! 👑",
+          "body": "Claim your throne at Royal Hill now.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t060_raja.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t060_raja.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t060_raja.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "79",
+          "theme": "Attitude",
+          "keyword": "king of island"
+        }
+      }
+    }
+  },
+  {
+    "id": 80,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Darr? Woh Kya Hota Hai? 🦁",
+          "body": "Escape the cops in a high-speed chase. Fearless Bhai only!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t061_fearless.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t061_fearless.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t061_fearless.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "80",
+          "theme": "Attitude",
+          "keyword": "fearless lion"
+        }
+      }
+    }
+  },
+  {
+    "id": 81,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Police Bhi Chup Ho Gayi 🚓",
+          "body": "Visit police HQ… if you've got the guts, Bhai!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t062_police.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t062_police.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t062_police.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "81",
+          "theme": "Attitude",
+          "keyword": "police station silence"
+        }
+      }
+    }
+  },
+  {
+    "id": 82,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Royal Swag Activated ✨",
+          "body": "New day, new look. Open your wardrobe!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t063_royal.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t063_royal.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t063_royal.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "82",
+          "theme": "Attitude",
+          "keyword": "royal swag"
+        }
+      }
+    }
+  },
+  {
+    "id": 83,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Sher Ki Sawari: Lion Hypercar 🏁",
+          "body": "White, black and gold – drive the most iconic ride!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t065_hypercar.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t065_hypercar.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t065_hypercar.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "83",
+          "theme": "Cars",
+          "keyword": "lion hypercar"
+        }
+      }
+    }
+  },
+  {
+    "id": 84,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Petrol Mehenga? Bhai Ko Kya! ⛽",
+          "body": "Fill up all 15 cars and hit the highway!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t066_petrol.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t066_petrol.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t066_petrol.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "84",
+          "theme": "Cars",
+          "keyword": "petrol price meme"
+        }
+      }
+    }
+  },
+  {
+    "id": 85,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Formula Car Pe Bhai 🏎️",
+          "body": "Feel F1 speed on the island highway!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t067_formula.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t067_formula.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t067_formula.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "85",
+          "theme": "Cars",
+          "keyword": "formula car"
+        }
+      }
+    }
+  },
+  {
+    "id": 86,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Superbike Pe Sheru 🏍️",
+          "body": "Beach roads + superbike = perfect evening ride.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t068_superbike.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t068_superbike.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t068_superbike.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "86",
+          "theme": "Cars",
+          "keyword": "superbike"
+        }
+      }
+    }
+  },
+  {
+    "id": 87,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Showroom Mein Golden Car Ghoom Rahi 🏆",
+          "body": "Visit the premium showroom – the rotating gold racer awaits!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t069_showroom.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t069_showroom.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t069_showroom.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "87",
+          "theme": "Cars",
+          "keyword": "golden showroom"
+        }
+      }
+    }
+  },
+  {
+    "id": 88,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Ek Tap, Gaadi Haazir 📱",
+          "body": "Summon any ride instantly from your Vehicle App!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t070_order.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t070_order.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t070_order.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "88",
+          "theme": "Cars",
+          "keyword": "order car app"
+        }
+      }
+    }
+  },
+  {
+    "id": 89,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "White Gold Suit = Trending Look ✨",
+          "body": "Wear the iconic viral outfit in-game now!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t071_suit.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t071_suit.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t071_suit.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "89",
+          "theme": "Style",
+          "keyword": "white gold suit"
+        }
+      }
+    }
+  },
+  {
+    "id": 90,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Gold Aviators Pehno, Swag Dikhao 🕶️",
+          "body": "The viral look is one tap away in your wardrobe.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t072_aviators.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t072_aviators.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t072_aviators.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "90",
+          "theme": "Style",
+          "keyword": "golden aviators"
+        }
+      }
+    }
+  },
+  {
+    "id": 91,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Kaunsa Look Aaj? 🤔",
+          "body": "White Gold, Classic or Black Premium – you decide!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t074_combo.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t074_combo.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t074_combo.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "91",
+          "theme": "Style",
+          "keyword": "outfit combo"
+        }
+      }
+    }
+  },
+  {
+    "id": 92,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Bhai Hai Mera ❤️",
+          "body": "Real bhai never leaves you alone. Neither does Sheru. Play!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t075_bhai_hai.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "92",
+          "theme": "Friendship",
+          "keyword": "bhai hai mera"
+        }
+      }
+    }
+  },
+  {
+    "id": 93,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Dost Ko Bhi Sheru Bana Do 🤝",
+          "body": "Share the game with your friends and flex together!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t076_share.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t076_share.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t076_share.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "93",
+          "theme": "Friendship",
+          "keyword": "share with dost"
+        }
+      }
+    }
+  },
+  {
+    "id": 94,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Duniya Saath Chhode, Sheru Saath Rahe 🦁",
+          "body": "Your royal life is always here – even offline.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t077_saath.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t077_saath.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t077_saath.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "94",
+          "theme": "Friendship",
+          "keyword": "sath khada"
+        }
+      }
+    }
+  },
+  {
+    "id": 95,
+    "schedule": {
+      "type": "lapsed_users"
+    },
+    "fcm": {
+      "message": {
+        "topic": "lapsed_users",
+        "notification": {
+          "title": "Bhai, Kahan Ho? 📞",
+          "body": "Royal Hill is asking for you. Come back home!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t078_kahan.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t078_kahan.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t078_kahan.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "95",
+          "theme": "Retention",
+          "keyword": "comeback 1 day"
+        }
+      }
+    }
+  },
+  {
+    "id": 96,
+    "schedule": {
+      "type": "lapsed_users"
+    },
+    "fcm": {
+      "message": {
+        "topic": "lapsed_users",
+        "notification": {
+          "title": "Gaadiyan Dhool Kha Rahi Hain 🚗",
+          "body": "3 days without a drive? Your supercars miss you!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t079_dhool.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t079_dhool.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t079_dhool.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "96",
+          "theme": "Retention",
+          "keyword": "comeback 3 days"
+        }
+      }
+    }
+  },
+  {
+    "id": 97,
+    "schedule": {
+      "type": "lapsed_users"
+    },
+    "fcm": {
+      "message": {
+        "topic": "lapsed_users",
+        "notification": {
+          "title": "Island Bina Raja Ke 👑",
+          "body": "A week without the king! Return and rule again.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t080_bina_raja.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t080_bina_raja.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t080_bina_raja.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "97",
+          "theme": "Retention",
+          "keyword": "comeback 7 days"
+        }
+      }
+    }
+  },
+  {
+    "id": 98,
+    "schedule": {
+      "type": "rotation",
+      "slot": "08:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Good Morning, Sheru Bhai ☀️",
+          "body": "Chai, sunrise and a supercar. Start the royal day!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t081_morning.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t081_morning.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t081_morning.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "98",
+          "theme": "Retention",
+          "keyword": "morning"
+        }
+      }
+    }
+  },
+  {
+    "id": 99,
+    "schedule": {
+      "type": "rotation",
+      "slot": "18:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Shaam Ki Sawari? 🌆",
+          "body": "Sunset drive along the coast is waiting for you.",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t082_evening.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t082_evening.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t082_evening.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "99",
+          "theme": "Retention",
+          "keyword": "evening"
+        }
+      }
+    }
+  },
+  {
+    "id": 100,
+    "schedule": {
+      "type": "rotation",
+      "slot": "22:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Raat Ke Raja 🌙",
+          "body": "Night-time island, empty roads. Perfect for Bhai!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t083_night.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t083_night.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t083_night.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "100",
+          "theme": "Retention",
+          "keyword": "late night"
+        }
+      }
+    }
+  },
+  {
+    "id": 101,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Net Nahi? Bhai Phir Bhi Chalega 📴",
+          "body": "Sheru Bhai plays fully offline. Anytime, anywhere!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t084_offline.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t084_offline.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t084_offline.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "101",
+          "theme": "Retention",
+          "keyword": "offline"
+        }
+      }
+    }
+  },
+  {
+    "id": 102,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🆕 Naya Update, Naya Swag",
+          "body": "Fresh improvements just landed. Update and play!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t086_update.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t086_update.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t086_update.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "102",
+          "theme": "Retention",
+          "keyword": "update"
+        }
+      }
+    }
+  },
+  {
+    "id": 103,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Bhai Ko 5 Star Do ⭐⭐⭐⭐⭐",
+          "body": "Loving the royal life? Rate us and support the game!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t087_rate.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t087_rate.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t087_rate.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "103",
+          "theme": "Retention",
+          "keyword": "rate 5 stars"
+        }
+      }
+    }
+  },
+  {
+    "id": 104,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Aaj Ka Challenge: Drive + Fly + Selfie 🏆",
+          "body": "Do all three today and feel like a true boss!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t088_challenge.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t088_challenge.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t088_challenge.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "104",
+          "theme": "Retention",
+          "keyword": "daily challenge"
+        }
+      }
+    }
+  },
+  {
+    "id": 105,
+    "schedule": {
+      "type": "dated",
+      "date": "12-25",
+      "slot": "09:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🎄 Merry Christmas, Sheru Bhai!",
+          "body": "Royal Hill is lit up for Christmas. Come celebrate!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t089_christmas.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t089_christmas.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t089_christmas.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "105",
+          "theme": "Seasonal",
+          "keyword": "christmas"
+        }
+      }
+    }
+  },
+  {
+    "id": 106,
+    "schedule": {
+      "type": "dated",
+      "date": "01-01",
+      "slot": "09:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🎆 2027 Mein Bhai Ka Raaj",
+          "body": "Ring in the New Year with a royal mansion party!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t090_newyear.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t090_newyear.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t090_newyear.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "106",
+          "theme": "Seasonal",
+          "keyword": "new year 2027"
+        }
+      }
+    }
+  },
+  {
+    "id": 107,
+    "schedule": {
+      "type": "rotation",
+      "months": [
+        12,
+        1,
+        2
+      ]
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "❄️ Thand Mein Bhi Garmi Bhai Ki",
+          "body": "Cold outside, hot supercars inside. Take a winter drive!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t092_winter.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t092_winter.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t092_winter.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "107",
+          "theme": "Seasonal",
+          "keyword": "winter"
+        }
+      }
+    }
+  },
+  {
+    "id": 108,
+    "schedule": {
+      "type": "rotation",
+      "weekend_only": true
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Weekend = Bhai Time 🎉",
+          "body": "Mansion, cars, jets – make this weekend royal!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t093_weekend.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t093_weekend.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t093_weekend.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "108",
+          "theme": "Seasonal",
+          "keyword": "weekend"
+        }
+      }
+    }
+  },
+  {
+    "id": 109,
+    "schedule": {
+      "type": "dated",
+      "date": "01-14",
+      "slot": "13:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🪁 Patang Udao, Jet Udao!",
+          "body": "Celebrate the festive season – fly high over the island!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t094_kite.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t094_kite.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t094_kite.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "109",
+          "theme": "Seasonal",
+          "keyword": "lohri makar sankranti"
+        }
+      }
+    }
+  },
+  {
+    "id": 110,
+    "schedule": {
+      "type": "dated",
+      "date": "01-26",
+      "slot": "09:00"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "🇮🇳 Republic Day Flyover",
+          "body": "Fly your fighter jet with pride over the island!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t095_republic.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t095_republic.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t095_republic.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "110",
+          "theme": "Seasonal",
+          "keyword": "republic day"
+        }
+      }
+    }
+  },
+  {
+    "id": 111,
+    "schedule": {
+      "type": "rotation"
+    },
+    "fcm": {
+      "message": {
+        "topic": "all",
+        "notification": {
+          "title": "Live Like a King. Drive Like a Boss. 👑",
+          "body": "Show your desi swag in the 3D open world!",
+          "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t100_tagline.jpg"
+        },
+        "android": {
+          "priority": "high",
+          "notification": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t100_tagline.jpg"
+          }
+        },
+        "apns": {
+          "payload": {
+            "aps": {
+              "mutable-content": 1
+            }
+          },
+          "fcm_options": {
+            "image": "https://raw.githubusercontent.com/piyushquizangomedia/sheru-bhai-swag-fcm/main/fcm/images_jpg/t100_tagline.jpg"
+          }
+        },
+        "data": {
+          "notification_id": "111",
+          "theme": "Fun",
+          "keyword": "live like king tagline"
+        }
+      }
+    }
+  }
+]

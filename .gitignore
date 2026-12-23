@@ -1,0 +1,7 @@
+# Never commit the Firebase service-account key
+*.json.key
+key.json
+*service-account*.json
+*firebase-adminsdk*.json
+__pycache__/
+gha-creds-*.json

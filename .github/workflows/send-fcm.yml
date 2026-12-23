@@ -1,0 +1,83 @@
+name: Sheru Bhai Swag FCM
+
+on:
+  schedule:
+    # One notification per hour, 07:00-23:59 IST. GitHub starts scheduled runs
+    # late and drops some, so this ticks 4 times an hour; the script sends only
+    # the first time in each IST hour and nothing between 00:00 and 07:00.
+    - cron: '7,22,37,52 1-18 * * *'   # 06:37-00:22 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (print only, send nothing)'
+        type: boolean
+        default: true
+      force:
+        description: 'Send now even if this hour was already sent'
+        type: boolean
+        default: false
+      lapsed_id:
+        description: 'Optional: win-back id (22, 95, 96, 97) to send to lapsed_users instead'
+        required: false
+        default: ''
+
+permissions:
+  contents: write   # to commit send_state.json back
+  id-token: write   # keyless login to Google (Workload Identity Federation)
+
+concurrency:
+  group: fcm-send
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fcm
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # latest send_state.json, even if this run was queued earlier
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: fcm/requirements.txt
+
+      - run: pip install -r requirements.txt
+
+      # No key file: the org blocks service-account keys. GitHub's OIDC token is
+      # exchanged for short-lived credentials of the Firebase service account.
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: firebase-adminsdk-fbsvc@sheru-bhai-gangster.iam.gserviceaccount.com
+          project_id: sheru-bhai-gangster
+
+      - name: Send
+        env:
+          IN_FORCE: ${{ inputs.force }}
+          IN_DRY: ${{ inputs.dry_run }}
+          IN_LAPSED: ${{ inputs.lapsed_id }}
+        run: |
+          DRY=""
+          [ "$IN_DRY" = "true" ] && DRY="--fcm-dry-run"   # FCM validates, delivers nothing
+          if [ -n "$IN_LAPSED" ]; then
+            python send_notifications.py --send-lapsed "$IN_LAPSED" --credentials "" $DRY
+            exit 0
+          fi
+          FORCE=""
+          [ "$IN_FORCE" = "true" ] && FORCE="--force"
+          python send_notifications.py --slot auto --credentials "" $DRY $FORCE
+
+      - name: Commit send state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add send_state.json send_log.jsonl 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No state change"; exit 0; fi
+          git commit -m "FCM: update send state [skip ci]"
+          git pull --rebase
+          git push
